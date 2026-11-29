@@ -2,9 +2,19 @@
   "calendarName": "مداد الروح",
   "region": "Saudi Arabia",
   "calendarType": "Shia Moon Sighting",
-  "status": "بانتظار إعلان ثبوت الهلال",
-  "source": "إعلانات ثبوت الهلال المعتمدة",
+  "status": "بيانات تجريبية لاختبار الاتصال",
+  "source": "اختبار تقني",
   "sourceURL": "https://arabic.nojumi.org/",
-  "lastUpdated": "",
-  "events": []
+  "lastUpdated": "2026-11-30",
+  "events": [
+    {
+      "id": "test-001",
+      "day": 13,
+      "month": 7,
+      "title": "مناسبة تجريبية لاختبار التقويم",
+      "type": "اختبار",
+      "source": "بيانات تجريبية",
+      "isConfirmed": false
+    }
+  ]
 }
