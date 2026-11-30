@@ -107,6 +107,79 @@
       "type": "ليلة مباركة",
       "source": "مفاتيح الجنان",
       "isConfirmed": false
-    }
+    },
+    {
+  "id": "imam-baqir-birth",
+  "day": 1,
+  "month": 7,
+  "title": "ولادة الإمام محمد الباقر عليه السلام",
+  "type": "ميلاد",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "imam-hadi-martyrdom",
+  "day": 3,
+  "month": 7,
+  "title": "استشهاد الإمام علي الهادي عليه السلام",
+  "type": "وفاة",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "imam-jawad-birth",
+  "day": 10,
+  "month": 7,
+  "title": "ولادة الإمام محمد الجواد عليه السلام",
+  "type": "ميلاد",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "imam-kadhim-martyrdom",
+  "day": 25,
+  "month": 7,
+  "title": "استشهاد الإمام موسى الكاظم عليه السلام",
+  "type": "وفاة",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "mabath",
+  "day": 27,
+  "month": 7,
+  "title": "عيد المبعث النبوي الشريف",
+  "type": "مناسبة",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "prophet-death",
+  "day": 28,
+  "month": 2,
+  "title": "وفاة رسول الله محمد صلى الله عليه وآله",
+  "type": "وفاة",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "imam-hasan-martyrdom",
+  "day": 28,
+  "month": 2,
+  "title": "استشهاد الإمام الحسن المجتبى عليه السلام",
+  "type": "وفاة",
+  "source": "تقويم شيعي للمراجعة",
+  "isConfirmed": false
+},
+{
+  "id": "imam-ridha-martyrdom",
+  "day": 30,
+  "month": 2,
+  "title": "استشهاد الإمام علي الرضا عليه السلام",
+  "type": "وفاة",
+  "source": "تقويم شيعي للمراجعة",
+  "narration": "رواية آخر صفر: الشيخ الطبرسي سنة 203هـ."
+  "isConfirmed": false
+}
   ]
 }
