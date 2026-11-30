@@ -2,9 +2,109 @@
   "calendarName": "مداد الروح",
   "region": "Saudi Arabia",
   "calendarType": "Shia Moon Sighting",
-  "status": "بيانات تجريبية لاختبار الاتصال",
-  "source": "اختبار تقني",
+  "status": "تقويم مناسبات هجرية - التواريخ بانتظار التحقق",
+  "source": "مراجعة المصادر الدينية وإعلانات ثبوت الهلال",
   "sourceURL": "https://arabic.nojumi.org/",
   "lastUpdated": "2026-11-30",
-  "events": []
+  "events": [
+    {
+      "id": "ashura",
+      "day": 10,
+      "month": 1,
+      "title": "عاشوراء — استشهاد الإمام الحسين عليه السلام",
+      "type": "شهادة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "tasu'a",
+      "day": 9,
+      "month": 1,
+      "title": "تاسوعاء",
+      "type": "مناسبة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "arbaeen",
+      "day": 20,
+      "month": 2,
+      "title": "الأربعين — أربعينية الإمام الحسين عليه السلام",
+      "type": "مناسبة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "ghadir",
+      "day": 18,
+      "month": 12,
+      "title": "عيد الغدير الأغر",
+      "type": "عيد",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "mubahala",
+      "day": 24,
+      "month": 12,
+      "title": "يوم المباهلة",
+      "type": "مناسبة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "imam-ali-birth",
+      "day": 13,
+      "month": 7,
+      "title": "ولادة أمير المؤمنين الإمام علي عليه السلام",
+      "type": "ميلاد",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "imam-husayn-birth",
+      "day": 3,
+      "month": 8,
+      "title": "ولادة الإمام الحسين عليه السلام",
+      "type": "ميلاد",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "imam-mahdi-birth",
+      "day": 15,
+      "month": 8,
+      "title": "ولادة الإمام المهدي عجل الله فرجه",
+      "type": "ميلاد",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "laylat-al-qadr-19",
+      "day": 19,
+      "month": 9,
+      "title": "ليلة القدر — الليلة التاسعة عشرة",
+      "type": "ليلة مباركة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "laylat-al-qadr-21",
+      "day": 21,
+      "month": 9,
+      "title": "ليلة القدر — الليلة الحادية والعشرون",
+      "type": "ليلة مباركة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    },
+    {
+      "id": "laylat-al-qadr-23",
+      "day": 23,
+      "month": 9,
+      "title": "ليلة القدر — الليلة الثالثة والعشرون",
+      "type": "ليلة مباركة",
+      "source": "مفاتيح الجنان",
+      "isConfirmed": false
+    }
+  ]
 }
