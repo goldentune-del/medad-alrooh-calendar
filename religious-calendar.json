@@ -8,6 +8,18 @@
   "lastUpdated": "2026-11-30",
   "currentHijriDay": null,
 "currentHijriMonth": null,
+  "moonSighting": {
+  "status": "بانتظار إعلان موثوق يشمل السعودية",
+  "country": "Saudi Arabia",
+  "announcement": null,
+  "source": null,
+  "sourceURL": null,
+  "lastUpdated": null,
+  "hijriDay": null,
+  "hijriMonth": null,
+  "hijriYear": null,
+  "isConfirmed": false
+},
   "events": [
     {
       "id": "ashura",
